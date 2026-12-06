@@ -1,0 +1,26 @@
+/*Titulo*/
+h2.TituloP{
+	font-size:300%;
+	color:#cc9933;
+}
+/*Iconos*/
+/* Iconos */
+.icono {
+    width: 18px;
+    height: 18px;
+    vertical-align: middle; /* Alinea el dibujo exactamente al centro del texto */
+}
+
+/*Cajas*/
+.lista td{
+	background-color:#00ffff;
+	width: 50px;
+	height: auto;  /*el alto es automatico*/
+	
+}
+.convertir td{
+	background-color:#00ffff;
+	width: 50px;
+	height: auto;  /*el alto es automatico*/
+	
+}

@@ -1,0 +1,122 @@
+/* Estilos globales básicos */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  padding-top: 70px; /* Evita que el contenido quede oculto bajo el menú fijo */
+}
+
+/* Barra de navegación fija en la parte superior */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 15px 50px;
+  box-sizing: border-box;
+  z-index: 1000;
+  transition: all 0.3s ease; /* Para el efecto de cambio con JS */
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px; /* Espacio entre enlaces */
+}
+.nav-links > li {
+  position: relative; /* Necesario para ubicar el submenú aquí */
+}
+
+.nav-links a {
+  color: #555;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  position: relative;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+}
+
+/* Efecto Hover: Línea animada que se expande abajo del texto */
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #007BFF; /* Color azul */
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%; /* Expande la línea al pasar el cursor o si está activo */
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #007BFF;
+}
+
+.nav-links > li > a:hover,
+.nav-links > li > a.active {
+  color: #007BFF;
+}
+
+/* --- ESTILOS DE LA CASILLA DESPLEGABLE --- */
+.dropdown-menu {
+  display: none; /* Oculto por defecto */
+  position: absolute;
+  top: 100%; /* Justo debajo del elemento padre */
+  left: 0;
+  background-color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  min-width: 150px;
+  border-radius: 4px;
+}
+
+/* Enlaces internos de la casilla desplegable */
+.dropdown-menu a {
+  padding: 8px 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Quitamos la línea azul en la casilla desplegable */
+.dropdown-menu a::after {
+  display: none !important;
+}
+
+/* Efecto hover dentro del menú desplegable */
+.dropdown-menu a:hover {
+  background-color: #f5f5f5;
+  color: #007BFF;
+}
+
+/* Mostrar la casilla al pasar el cursor */
+.nav-links > li:hover .dropdown-menu {
+  display: block;
+}
+
+/* Clase que aplicará JavaScript cuando el usuario haga scroll */
+.navbar.scrolled {
+  padding: 10px 50px; /* El menú se vuelve más compacto */
+  background-color: rgba(255, 255, 255, 0.95); /* Se vuelve un poco transparente */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}

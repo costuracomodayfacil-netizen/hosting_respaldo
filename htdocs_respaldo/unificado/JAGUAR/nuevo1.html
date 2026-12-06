@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LISTA DE BASICA ARTICULOS EN TIENDA 2.0</title>
+    <meta charset="utf-8"/>
+    <link rel="stylesheet" type="text/css" href="listacompra.css">
+</head>
+<body>
+	<!---------------------------------------------------------------->
+	<!--------------------------TITULO-------------------->
+	<!---------------------------------------------------------------->
+    <h2 class="TituloP">AGREGAR NUEVO REGISTRO</h2>
+	<!---------------------------------------------------------------->
+	<!-----------------LLENADO DE FORMULARIO-------------------------->
+	<!---------------------------------------------------------------->
+    <!--------Iconos------------->
+	<img src="iconos/fecha.png" alt="Fecha" class="icono"> 
+	Fecha: <input type="text" id="cajaFecha" placeholder="Ej: 1/1/2026">
+	<!--------Iconos------------->
+	<img src="iconos/hora.png" alt="Hora" class="icono"> 
+    Hora: <input type="text" id="cajaHora" placeholder="Ej: 10:30"><br><br>
+	<!--------Iconos------------->
+	<img src="iconos/trabajo.png" alt="Trabajo" class="icono"> 
+    Trabajo: <input type="text" id="cajaTrabajo" placeholder="Ej: Arroba">
+	<!--------Iconos------------->
+	<img src="iconos/precio.png" alt="Precio" class="icono"> 
+    Precio (Bs.): <input type="text" id="cajaPrecio" placeholder="Ej: 2.875">
+	<!--------Iconos------------->
+	<img src="iconos/tiempos.png" alt="Tiempos" class="icono"> 
+    Tiempo: <input type="text" id="cajaTiempo" placeholder="Ej: 1 min"><br><br>
+    <!---------------------------------------------------------------->
+	<!--------BOTONES DE AGREGADO; MODIFICADO; ELIMINADO------------->
+	<!---------------------------------------------------------------->
+
+	<!---------------------------------------------------------------->
+	<!--------BOTONES DE GUARDADO Y CANCELADO------------------------->
+	<!---------------------------------------------------------------->
+	<button id="btnPrincipal" onclick="procesarFormulario()">
+		<img src="iconos/carrito_compra.png" alt="Carrito" class="icono"> Agregar a la tabla
+	</button>
+
+	<button id="btnCancelar" onclick="cancelarEdicion()" style="display: none;">
+		Cancelar
+	</button>
+	<!---------------------------------------------------------------->
+	<!---------------------------------------------------------------->
+	<!---------------------------------------------------------------->
+	<!-------Convertidor--->
+    <div class="convertir" id="zonaTabla"></div>
+	<!--------------------------script---------------------->
+    <script src="conversion.js"></script>
+	
+
+</body>
+</html>
+
